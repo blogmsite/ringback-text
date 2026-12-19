@@ -499,6 +499,25 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
 </style>
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7175289680968176" crossorigin="anonymous"></script>
+<style>/* rb-batch1 */
+.rb-byline{margin:14px 0;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);font-size:.95rem}
+.rb-note,.rb-update{margin:18px 0;padding:16px 18px;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;background:var(--surface)}
+.rb-update{border-left-color:var(--teal)}
+.rb-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+.rb-table{width:100%;border-collapse:collapse;min-width:560px;background:var(--surface);font-size:.95rem}
+.rb-table th,.rb-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.rb-table th{background:var(--surface2)}
+.rb-flow{display:grid;gap:8px;margin:18px 0}
+.rb-step{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface)}
+.rb-arrow{text-align:center;color:var(--muted);font-weight:800}
+.rb-templates{display:grid;gap:14px;margin:18px 0}
+.rb-template{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--surface)}
+.rb-template h3{margin-bottom:8px}
+.rb-meta{color:var(--muted);font-size:.88rem;margin:8px 0}
+.rb-copy{border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer;font-family:inherit}
+.rb-copy:hover{border-color:var(--accent)}
+@media(max-width:640px){.rb-table{min-width:480px}.rb-byline,.rb-note,.rb-update{padding:12px 14px}}
+</style>
 </head>
 <body>
 
@@ -515,12 +534,12 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
     <nav class="nav-links" aria-label="Page sections">
       <a href="#how">How it works</a>
       <a href="#demo">Interactive demo</a>
-      <a href="#pricing">Pricing</a>
+      <a href="#pricing">Launch pricing</a>
       <a href="/guides/">Guides</a>
       
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-accent btn-sm" href="#pricing" style="margin-left:auto">See pricing</a>
+    <a class="btn btn-accent btn-sm" href="#pricing" style="margin-left:auto">Launch pricing</a>
   </div>
 </header>
 
@@ -538,10 +557,10 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
         <a class="btn btn-accent" href="#demo">Try the interactive demo
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <a class="btn btn-navy" href="#pricing">See pricing — from $49/mo</a>
+        <a class="btn btn-navy" href="#pricing">See launch pricing — from $49/mo</a>
       </div>
       <div class="hero-points">
-        <span><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#2BD98F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Live in one business day</span>
+        <span><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#2BD98F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Pre-launch: demo + guides live now</span>
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#2BD98F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Keep your existing number</span>
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#2BD98F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> No app to install</span>
       </div>
@@ -585,7 +604,7 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
           </div>
           <div class="booked-card" id="bookedCard">
             <span class="tick"><svg width="19" height="19" viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#06281A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <span><b>Lead converted — $450 job booked</b><small>Sarah J. saved as a lead · Owner alerted · Competitor never got the call</small></span>
+            <span><b>Lead converted — $450 job booked (fictional example)</b><small>Fictional illustration: Sarah J. and Mike's Plumbing are invented to show the flow; $450 is an example job value, not a customer result.</small></span>
           </div>
 
           <div class="mg-caption" id="mgCaption" aria-live="polite">
@@ -779,14 +798,14 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
     <div class="paywall" id="paywall" role="alert">
       <span class="pw-k">Free limit reached</span>
       <h3>Your 3 free text-backs are used — text-back is now paused for this account</h3>
-      <p>That's exactly how the live trial works: the counter belongs to the business account, so it doesn't reset by logging out and back in. Everything you captured stays saved — pick a plan and text-back switches straight back on, right where you left off. Nothing is charged until you check out on a plan.</p>
+      <p>That's how the planned trial will work: the counter belongs to the business account, so it doesn't reset by logging out and back in. Everything you captured stays saved — at launch, picking a plan would switch text-back back on right where you left off. Today this is a demo only — nothing is charged and no real text is sent.</p>
       <div class="pw-saved" id="paywallLeads"></div>
       <div class="pw-plans">
         <a class="btn btn-ghost" href="#pricing">Starter — $49/mo</a>
         <a class="btn btn-accent" href="#pricing">Growth — $79/mo · most popular</a>
         <a class="btn btn-ghost" href="#pricing">Pro Crew — $129/mo</a>
       </div>
-      <p class="pw-note">Checkout and live texting are not connected yet — this is a demo.</p>
+      <p class="pw-note">Checkout and live texting are not connected yet — this is a demo. Join the launch waitlist by email or WhatsApp; no payment is taken today.</p>
     </div>
   </div>
 </section>
@@ -862,7 +881,7 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
       <article class="feat reveal">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 5.8v5.4c0 4.4 3 7.7 7 9.3 4-1.6 7-4.9 7-9.3V5.8L12 3Z" stroke="#FF5A1F" stroke-width="2" stroke-linejoin="round"/><path d="m9 11.8 2.2 2.2 4-4.3" stroke="#0B927D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
         <h3>Compliance built in</h3>
-        <p>A2P 10DLC-registered sending, business identification in the first message, and automatic STOP opt-out handling — set up for you, not left to you.</p>
+        <p>Designed for A2P 10DLC-registered sending, business identification in the first message, and automatic STOP opt-out handling — planned as done-for-you setup at launch.</p>
       </article>
       <article class="feat reveal">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H12l-4.6 4v-4H6.5A2.5 2.5 0 0 1 4 13.5v-8Z" fill="#FF5A1F"/><circle cx="8.6" cy="9.5" r="1.15" fill="#fff"/><circle cx="12" cy="9.5" r="1.15" fill="#fff"/><circle cx="15.4" cy="9.5" r="1.15" fill="#fff"/></svg></span>
@@ -877,9 +896,9 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
 <section class="price-band" id="pricing">
   <div class="wrap">
     <div class="sec-head center reveal">
-      <span class="kicker">Pricing</span>
+      <span class="kicker">Launch pricing</span>
       <h2>Less than one saved job a month</h2>
-      <p>Every plan is set up for you, and every plan starts with a concierge trial on your real calls.</p>
+      <p>RingBack is pre-launch: the interactive demo and guides are live, checkout and live texting are not connected yet. These are the launch prices we plan to open with in Dallas–Fort Worth and Atlanta — join the waitlist and we will tell you before anything is charged.</p>
       <div style="margin-top:20px">
         <span class="toggle" role="group" aria-label="Billing period">
           <button id="tgMonthly" class="on" type="button">Monthly</button>
@@ -892,7 +911,7 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
         <div class="plan">Starter</div>
         <p class="for">Solo operators getting their first system</p>
         <div class="amount"><span data-m="49" data-a="41">$49</span><small> / month</small></div>
-        <p class="bill-note" data-note>Billed monthly · cancel anytime</p>
+        <p class="bill-note" data-note>Launch price · billed monthly at launch</p>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#0B927D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>1 business number</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#0B927D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Instant missed-call text-back</li>
@@ -900,14 +919,14 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#0B927D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Owner text alerts</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#0B927D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 150 text-backs / month</li>
         </ul>
-        <a class="btn btn-ghost" href="#demo">Choose Starter</a>
+        <a class="btn btn-ghost" href="#waitlist">Join waitlist — Starter</a>
       </article>
       <article class="price-card featured reveal">
         <span class="rec-badge">Recommended · the $79 test plan</span>
         <div class="plan">Growth</div>
         <p class="for">2–10 person crews that live on inbound calls</p>
         <div class="amount"><span data-m="79" data-a="66">$79</span><small> / month</small></div>
-        <p class="bill-note" data-note>Billed monthly · cancel anytime</p>
+        <p class="bill-note" data-note>Launch price · billed monthly at launch</p>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#2BD98F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Starter</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#2BD98F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>After-hours &amp; holiday wording</li>
@@ -915,13 +934,13 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#2BD98F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Review request after each job</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#2BD98F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 500 text-backs / month</li>
         </ul>
-        <a class="btn btn-accent" href="#demo">Choose Growth</a>
+        <a class="btn btn-accent" href="#waitlist">Join waitlist — Growth</a>
       </article>
       <article class="price-card reveal">
         <div class="plan">Pro Crew</div>
         <p class="for">Multi-truck and multi-location companies</p>
         <div class="amount"><span data-m="129" data-a="108">$129</span><small> / month</small></div>
-        <p class="bill-note" data-note>Billed monthly · cancel anytime</p>
+        <p class="bill-note" data-note>Launch price · billed monthly at launch</p>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#0B927D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Growth</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#0B927D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 3 numbers / locations</li>
@@ -929,10 +948,10 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#0B927D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Monthly missed-call report</li>
           <li><svg viewBox="0 0 24 24" fill="none"><path d="M4 12.5 9.5 18 20 6.5" stroke="#0B927D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 1,500 text-backs / month</li>
         </ul>
-        <a class="btn btn-ghost" href="#demo">Choose Pro Crew</a>
+        <a class="btn btn-ghost" href="#waitlist">Join waitlist — Pro Crew</a>
       </article>
     </div>
-    <p class="price-foot">Done-for-you setup is included during launch (number connection, A2P registration, message wording, booking link). No contracts — if it doesn't save you a job, it isn't earning its $79.</p>
+    <p class="price-foot" id="waitlist">Done-for-you setup is planned at launch (number connection, A2P registration, message wording, booking link). No payment is taken today and there is no checkout yet — to join the launch waitlist, email <a href="mailto:digitera.info@gmail.com?subject=RingBack%20launch%20waitlist">digitera.info@gmail.com</a> or message us on <a href="https://wa.me/923191520187" rel="noopener">WhatsApp +92 319 1520187</a> with your trade and city. Final terms, including cancellation, will be published before any plan can be bought.</p>
   </div>
 </section>
 
@@ -971,11 +990,11 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button" aria-expanded="false">How do the 3 free text-backs work?<span class="arr">▾</span></button>
-        <div class="faq-a"><p>Every business account starts with 3 free text-backs — real missed calls answered by the live system once you're set up, no card needed. The counter belongs to your account, not to a login, so it can't be reset by signing out and back in. When the 3 are used, text-back pauses, your leads and bookings stay saved, and picking any plan switches it straight back on.</p></div>
+        <div class="faq-a"><p>At launch, every business account is planned to start with 3 free text-backs once set up, no card needed. Today the 3 free text-backs run inside the homepage demo only — no real text is sent. The counter belongs to your account, not to a login, so it can't be reset by signing out and back in. In the demo, when the 3 are used the counter pauses; at launch, picking a plan would switch text-back back on.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q" type="button" aria-expanded="false">Can I cancel anytime?<span class="arr">▾</span></button>
-        <div class="faq-a"><p>Yes. Monthly plans are cancel-anytime with no contract, and annual plans exist only because they save you two months — not to lock you in. If it isn't recovering jobs, it shouldn't be billing you.</p></div>
+        <button class="faq-q" type="button" aria-expanded="false">What are the cancellation terms?<span class="arr">▾</span></button>
+        <div class="faq-a"><p>RingBack is pre-launch and no plan can be bought yet, so there is nothing to cancel today. Launch pricing is shown above; final billing and cancellation terms will be published in our Terms before checkout opens, and no payment will be taken before then.</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" type="button" aria-expanded="false">Which trades does it work for?<span class="arr">▾</span></button>
@@ -994,8 +1013,8 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="kicker">Guides</span>
-      <h2>Latest guides</h2>
-      <p>Plain-English guides for owners: the law, the cost of a missed call, and the setup that stops the leak.</p>
+      <h2>Recently updated guides</h2>
+      <p>Plain-English guides for owners, updated 17 December 2026: the law, the cost of a missed call, copy-paste templates and an honest software comparison.</p>
     </div>
     <div class="home-guides reveal">
       <div class="guide-card"><h3><a href="/blog/is-it-legal-to-text-back-a-missed-call/">Is It Legal to Text Back a Missed Call? TCPA Guide</a></h3><p>A text back to someone who just called you is not the same as a marketing blast. What the TCPA actually requires, in plain English.</p><a class="read" href="/blog/is-it-legal-to-text-back-a-missed-call/">Read the guide &rarr;</a></div>
@@ -1021,7 +1040,7 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
       <nav aria-label="Footer" style="display:grid;gap:8px;font-size:.93rem">
         <a href="#how">How RingBack works</a>
         <a href="#demo">Try the interactive demo</a>
-        <a href="#pricing">Plans &amp; pricing</a>
+        <a href="#pricing">Launch pricing</a>
         <a href="/guides/">Guides</a>
       </nav>
       <nav aria-label="Footer decisions" style="display:grid;gap:8px;font-size:.93rem">
@@ -1030,6 +1049,8 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
         <a href="/about.html">About RingBack</a>
         <a href="/contact.html">Contact</a>
         <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <a href="/editorial-policy.html">Editorial Policy</a>
         <a href="#faq">Common questions</a>
         
       </nav>
@@ -1577,7 +1598,7 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
       s.textContent = '$' + (annual ? s.getAttribute('data-a') : s.getAttribute('data-m'));
     });
     document.querySelectorAll('[data-note]').forEach(function(n){
-      n.textContent = annual ? 'Per month, billed annually (2 months free)' : 'Billed monthly · cancel anytime';
+      n.textContent = annual ? 'Per month, billed annually (2 months free)' : 'Launch price · billed monthly at launch';
     });
   }
   m.addEventListener('click', function(){ setMode(false); });

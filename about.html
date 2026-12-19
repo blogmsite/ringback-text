@@ -476,6 +476,25 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
 .guide-card h3{margin:0 0 6px;font-family:'Sora'}
 .guide-card p{margin:0 0 10px}
 </style>
+<style>/* rb-batch1 */
+.rb-byline{margin:14px 0;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);font-size:.95rem}
+.rb-note,.rb-update{margin:18px 0;padding:16px 18px;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;background:var(--surface)}
+.rb-update{border-left-color:var(--teal)}
+.rb-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+.rb-table{width:100%;border-collapse:collapse;min-width:560px;background:var(--surface);font-size:.95rem}
+.rb-table th,.rb-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.rb-table th{background:var(--surface2)}
+.rb-flow{display:grid;gap:8px;margin:18px 0}
+.rb-step{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface)}
+.rb-arrow{text-align:center;color:var(--muted);font-weight:800}
+.rb-templates{display:grid;gap:14px;margin:18px 0}
+.rb-template{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--surface)}
+.rb-template h3{margin-bottom:8px}
+.rb-meta{color:var(--muted);font-size:.88rem;margin:8px 0}
+.rb-copy{border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer;font-family:inherit}
+.rb-copy:hover{border-color:var(--accent)}
+@media(max-width:640px){.rb-table{min-width:480px}.rb-byline,.rb-note,.rb-update{padding:12px 14px}}
+</style>
 </head>
 <body>
 <header class="site">
@@ -489,11 +508,11 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
     <nav class="nav-links" aria-label="Page sections">
       <a href="/#how">How it works</a>
       <a href="/#demo">Interactive demo</a>
-      <a href="/#pricing">Pricing</a>
+      <a href="/#pricing">Launch pricing</a>
       <a href="/guides/">Guides</a>
       <a href="/#faq">FAQ</a>
     </nav>
-    <a class="btn btn-accent btn-sm" href="/#pricing" style="margin-left:auto">See pricing</a>
+    <a class="btn btn-accent btn-sm" href="/#pricing" style="margin-left:auto">Launch pricing</a>
   </div>
 </header>
 <main>
@@ -501,18 +520,20 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
 <h1>About RingBack Text</h1>
 <p class="lede">Every missed call becomes a booked job — automatically.</p>
 <div class="article">
-<p>RingBack Text is a missed-call text-back service built for owner-operated home-service businesses: plumbers, HVAC technicians, and electricians. It was developed by <a href="https://digitera.art" target="_blank" rel="noopener">DigiTera</a>.</p>
-<h2>The problem</h2>
-<p>When you are under a sink, on a roof, or inside a panel, you cannot answer the phone. The customer does not wait — research by CallRail (2025, 1,000 respondents) found that 78% of people abandon a business after an unanswered call, and 82% would call a competitor instead. ServiceTitan's data shows a typical shop books only about 42% of its calls. Every missed call is a job that went somewhere else.</p>
-<h2>What RingBack does</h2>
-<p>The second a call is missed, RingBack texts the caller back — friendly, instant, and with your booking link. The customer can book in one tap or simply reply. You get an alert, the lead is saved, and the job is yours. There is no new phone number to advertise, no hardware to buy, and no receptionist to hire: it runs on the number you already use.</p>
-<h2>Who it is for</h2>
-<p>Small trade businesses where the owner or a small crew does the work — starting with plumbing, then HVAC and electrical. Our first launch markets are Dallas–Fort Worth and Atlanta, where small shops lose the most jobs to missed calls during busy hours.</p>
-<h2>How it is priced</h2>
-<p>Plans start at $49 per month, with Growth at $79 and Pro Crew at $129. Every account gets 3 free text-backs to try the live demo on the homepage before paying anything.</p>
-<h2>Developed by DigiTera</h2>
-<p>RingBack Text is developed by DigiTera, a digital marketing agency. Learn more at <a href="https://digitera.art" target="_blank" rel="noopener">digitera.art</a>.</p>
-</div>
+<p class="rb-byline">By <strong>Intsam</strong>, RingBack product lead at DigiTera &middot; Last updated 17 December 2026</p>
+<h2>Who is behind RingBack</h2>
+<p>RingBack Text is developed by <a href="https://digitera.art" rel="noopener">DigiTera</a>, a digital agency based in Burewala, Pakistan, led by CEO Rubab Aslam. The product lead for RingBack is Intsam, who owns the product direction, the guides on this site, and the launch plan. We are a small, named team — not an anonymous software brand — and you can reach us directly through the <a href="/contact.html">contact page</a>.</p>
+<h2>Why we are building it</h2>
+<p>Owner-operated plumbing, HVAC and electrical shops lose work in a very specific moment: the owner is under a sink, on a roof or inside a panel, the phone rings, and the caller — who usually has an urgent problem — dials the next company on Google instead of leaving a voicemail. Published research points the same way: CallRail’s 2025 consumer survey (1,000 respondents) found 78% of people would abandon a business after an unanswered call and 82% would call a competitor, while ServiceTitan’s platform data puts typical call booking rates at about 42%. Those are other companies’ figures, cited with their methods in our guides — but the underlying problem is one every small trade owner recognises.</p>
+<p>RingBack is our answer to that moment: when a call is missed, the caller immediately receives a friendly text from the business, with a booking link, so the job can be booked or the conversation continued by reply instead of being lost to voicemail. The design rules are deliberately conservative: one informational message about the caller’s own call, the business identified by name, STOP and HELP included, no marketing enrolment, and a human taking over as soon as the customer replies.</p>
+<h2>Where RingBack is today — honestly</h2>
+<p>RingBack is <strong>pre-launch</strong>. What is live today is this website: an interactive demo that shows the missed-call flow end to end, a missed-call cost calculator, and a library of practical guides on the law, costs, templates and software choices around missed calls. Checkout and live texting are <strong>not connected yet</strong>, no plan can be bought today, and the prices on the homepage are launch pricing — the prices we plan to open with, published early so owners can judge them. The demo scenario (Mike’s Plumbing and Sarah J.) is fictional and labelled as such; we have no customer results to report yet and we will not invent any.</p>
+<h2>Launch markets and trades</h2>
+<p>Our first launch markets are Dallas–Fort Worth and Atlanta, starting with plumbing and expanding to HVAC and electrical — the trades where one missed emergency call is worth the most and where the owner is least able to answer live. Other cities and trades appear in our guides because the missed-call problem is the same there, not because RingBack is available there today. If you are outside the launch markets, the guides and templates are still free to use, and the waitlist tells us where to launch next.</p>
+<h2>How we write the guides</h2>
+<p>The guides exist because owners kept asking the same questions — is texting back legal, what does a missed call actually cost, what should the first text say, which tool is worth paying for. Our <a href="/editorial-policy.html">editorial policy</a> explains who writes them, how prices and statistics are checked and dated, and our standing rule that illustrative numbers are labelled as illustrative. Where we compare software, we disclose that RingBack is our own product and mark any competitor price we could not verify on the vendor’s own page as “check vendor”.</p>
+<h2>What happens next</h2>
+<p>Next is connecting live texting properly — A2P 10DLC registration, carrier compliance, opt-out handling that meets the current FCC revocation rules — and opening the waitlist to the first Dallas–Fort Worth and Atlanta shops. Until then, try the <a href="/#demo">interactive demo</a>, count your own missed calls with the <a href="/blog/how-many-calls-do-plumbers-miss/">20-minute worksheet</a>, or join the launch waitlist via the <a href="/contact.html">contact page</a>. If RingBack would not save you a job, we would rather you found that out from the demo than from a bill.</p>
 </div>
 </main>
 <footer class="site">
@@ -525,13 +546,15 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
       <nav aria-label="Footer" style="display:grid;gap:8px;font-size:.93rem">
         <a href="/#how">How RingBack works</a>
         <a href="/#demo">Try the interactive demo</a>
-        <a href="/#pricing">Plans &amp; pricing</a>
+        <a href="/#pricing">Launch pricing</a>
         <a href="/guides/">Guides</a>
       </nav>
       <nav aria-label="Footer company" style="display:grid;gap:8px;font-size:.93rem">
         <a href="/about.html">About RingBack</a>
         <a href="/contact.html">Contact</a>
         <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <a href="/editorial-policy.html">Editorial Policy</a>
         <a href="/#faq">Common questions</a>
       </nav>
       <nav aria-label="Resources" style="display:grid;gap:8px;font-size:.93rem">

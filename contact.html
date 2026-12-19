@@ -476,6 +476,25 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
 .guide-card h3{margin:0 0 6px;font-family:'Sora'}
 .guide-card p{margin:0 0 10px}
 </style>
+<style>/* rb-batch1 */
+.rb-byline{margin:14px 0;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);font-size:.95rem}
+.rb-note,.rb-update{margin:18px 0;padding:16px 18px;border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:12px;background:var(--surface)}
+.rb-update{border-left-color:var(--teal)}
+.rb-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+.rb-table{width:100%;border-collapse:collapse;min-width:560px;background:var(--surface);font-size:.95rem}
+.rb-table th,.rb-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.rb-table th{background:var(--surface2)}
+.rb-flow{display:grid;gap:8px;margin:18px 0}
+.rb-step{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--surface)}
+.rb-arrow{text-align:center;color:var(--muted);font-weight:800}
+.rb-templates{display:grid;gap:14px;margin:18px 0}
+.rb-template{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--surface)}
+.rb-template h3{margin-bottom:8px}
+.rb-meta{color:var(--muted);font-size:.88rem;margin:8px 0}
+.rb-copy{border:1.5px solid var(--line);background:var(--surface2);color:var(--ink);border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer;font-family:inherit}
+.rb-copy:hover{border-color:var(--accent)}
+@media(max-width:640px){.rb-table{min-width:480px}.rb-byline,.rb-note,.rb-update{padding:12px 14px}}
+</style>
 </head>
 <body>
 <header class="site">
@@ -489,11 +508,11 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
     <nav class="nav-links" aria-label="Page sections">
       <a href="/#how">How it works</a>
       <a href="/#demo">Interactive demo</a>
-      <a href="/#pricing">Pricing</a>
+      <a href="/#pricing">Launch pricing</a>
       <a href="/guides/">Guides</a>
       <a href="/#faq">FAQ</a>
     </nav>
-    <a class="btn btn-accent btn-sm" href="/#pricing" style="margin-left:auto">See pricing</a>
+    <a class="btn btn-accent btn-sm" href="/#pricing" style="margin-left:auto">Launch pricing</a>
   </div>
 </header>
 <main>
@@ -501,18 +520,24 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
 <h1>Contact RingBack Text</h1>
 <p class="lede">Questions about RingBack, pricing, or getting set up? Here is how to reach us.</p>
 <div class="article">
-<h2>Try it first — it takes 30 seconds</h2>
-<p>The fastest way to understand RingBack is the <a href="/#demo">interactive demo on the homepage</a>. It shows a missed call, the automatic text-back, and a one-tap booking, exactly as your customers would see it.</p>
-<h2>Talk to us</h2>
-<p>RingBack Text is developed by DigiTera. For sales, setup, or support questions, reach us through DigiTera at <a href="https://digitera.art" target="_blank" rel="noopener">digitera.art</a>.</p>
-<h2>What to include</h2>
+<p class="rb-byline">RingBack Text is developed by DigiTera (Burewala, Pakistan). Product lead: Intsam. &middot; Last updated 17 December 2026</p>
+<h2>Email us</h2>
+<p>The fastest way to reach us is email: <a href="mailto:digitera.info@gmail.com">digitera.info@gmail.com</a>. Use it for launch-waitlist requests, questions about the guides, corrections, or partnership enquiries. We aim to reply within one business day, Monday to Saturday (Pakistan time, UTC+5).</p>
+<h2>WhatsApp</h2>
+<p>You can also message DigiTera on WhatsApp at <a href="https://wa.me/923191520187" rel="noopener">+92 319 1520187</a>. Please say “RingBack” in your first message so it reaches the right person, and include your trade and city.</p>
+<h2>Join the launch waitlist</h2>
+<p>RingBack is pre-launch: the demo and guides are live, checkout and live texting are not connected yet, and no payment is taken today. To join the Dallas–Fort Worth / Atlanta launch waitlist — or to register interest from another city — email or WhatsApp us with:</p>
 <ul>
-<li>Your trade (plumbing, HVAC, or electrical) and your city</li>
-<li>Roughly how many calls you miss in a typical week</li>
+<li>Your trade (plumbing, HVAC, electrical, or other)</li>
+<li>Your city and service area</li>
+<li>Roughly how many calls you miss in a typical week (our <a href="/blog/how-many-calls-do-plumbers-miss/">20-minute worksheet</a> helps)</li>
 <li>Whether you already have a booking link or scheduling tool</li>
 </ul>
-<p>We reply within one business day.</p>
-</div>
+<p>We will reply to confirm you are on the list and contact you before launch pricing or terms change. Joining the waitlist creates no contract and no charge.</p>
+<h2>Corrections and guide feedback</h2>
+<p>If a price, rule or statistic in a guide looks wrong or out of date, tell us which page and what you found — our <a href="/editorial-policy.html">editorial policy</a> explains how we check and correct content. Legal questions about your own texting setup need your own attorney; our <a href="/blog/is-it-legal-to-text-back-a-missed-call/">TCPA guide</a> is general information, not legal advice.</p>
+<h2>Try it first</h2>
+<p>The <a href="/#demo">interactive demo on the homepage</a> takes about 30 seconds and shows a missed call, the automatic text-back and a one-tap booking exactly as a customer would see it. The scenario is fictional; no real text is sent.</p>
 </div>
 </main>
 <footer class="site">
@@ -525,13 +550,15 @@ footer.site a{color:var(--on-navy);text-decoration:none;font-weight:700}
       <nav aria-label="Footer" style="display:grid;gap:8px;font-size:.93rem">
         <a href="/#how">How RingBack works</a>
         <a href="/#demo">Try the interactive demo</a>
-        <a href="/#pricing">Plans &amp; pricing</a>
+        <a href="/#pricing">Launch pricing</a>
         <a href="/guides/">Guides</a>
       </nav>
       <nav aria-label="Footer company" style="display:grid;gap:8px;font-size:.93rem">
         <a href="/about.html">About RingBack</a>
         <a href="/contact.html">Contact</a>
         <a href="/privacy.html">Privacy Policy</a>
+        <a href="/terms.html">Terms of Service</a>
+        <a href="/editorial-policy.html">Editorial Policy</a>
         <a href="/#faq">Common questions</a>
       </nav>
       <nav aria-label="Resources" style="display:grid;gap:8px;font-size:.93rem">
